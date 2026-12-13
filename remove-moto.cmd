@@ -31,5 +31,6 @@ adb shell pm uninstall -k --user 0 com.android.traceur
 adb shell pm uninstall -k --user 0 com.google.android.ondevicepersonalization.services
 adb shell pm uninstall -k --user 0 com.mediatek.apmonitor
 adb shell pm uninstall -k --user 0 com.amazon.appmanager
+adb shell pm uninstall -k --user 0 com.facebook.katana
 
 pause
